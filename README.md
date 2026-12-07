@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/mrishika165/Project_DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mrishika165/Project_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/mrishika165/Project_DSA/tree/master/0031-next-permutation) |
+| [0061-rotate-list](https://github.com/mrishika165/Project_DSA/tree/master/0061-rotate-list) |
 | [0283-move-zeroes](https://github.com/mrishika165/Project_DSA/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/mrishika165/Project_DSA/tree/master/0061-rotate-list) |
 | [0206-reverse-linked-list](https://github.com/mrishika165/Project_DSA/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
