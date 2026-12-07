@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/mrishika165/Project_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mrishika165/Project_DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mrishika165/Project_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/mrishika165/Project_DSA/tree/master/0031-next-permutation) |
 | [0283-move-zeroes](https://github.com/mrishika165/Project_DSA/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/mrishika165/Project_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mrishika165/Project_DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mrishika165/Project_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/mrishika165/Project_DSA/tree/master/0031-next-permutation) |
 | [0283-move-zeroes](https://github.com/mrishika165/Project_DSA/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
