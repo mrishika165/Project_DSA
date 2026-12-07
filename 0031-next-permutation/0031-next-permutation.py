@@ -14,9 +14,10 @@ class Solution:
                 if nums[j]>nums[bp]:
                     nums[bp],nums[j] = nums[j],nums[bp]
                     break 
-        left = bp+1 
-        right = n-1 
-        while left<right:
-            nums[left],nums[right] = nums[right],nums[left]
-            left+=1 
-            right-=1 
+        # left = bp+1 
+        # right = n-1 
+        # while left<right:
+        #     nums[left],nums[right] = nums[right],nums[left]
+        #     left+=1 
+        #     right-=1 
+        nums[bp+1:] = reversed(nums[bp+1:])
