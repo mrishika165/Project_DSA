@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mrishika165/Project_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/mrishika165/Project_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mrishika165/Project_DSA/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/mrishika165/Project_DSA/tree/master/0283-move-zeroes) |
@@ -69,4 +70,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/mrishika165/Project_DSA/tree/master/0176-second-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/mrishika165/Project_DSA/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/mrishika165/Project_DSA/tree/master/0182-duplicate-emails) |
+## String
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mrishika165/Project_DSA/tree/master/0005-longest-palindromic-substring) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mrishika165/Project_DSA/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mrishika165/Project_DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
