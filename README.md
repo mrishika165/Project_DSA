@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/mrishika165/Project_DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mrishika165/Project_DSA/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mrishika165/Project_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/mrishika165/Project_DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -119,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mrishika165/Project_DSA/tree/master/0022-generate-parentheses) |
+## Sliding Window
+|  |
+| ------- |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/mrishika165/Project_DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 <!---LeetCode Topics End-->
