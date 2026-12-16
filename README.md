@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/mrishika165/Project_DSA/tree/master/0031-next-permutation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mrishika165/Project_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/mrishika165/Project_DSA/tree/master/0283-move-zeroes) |
+| [0713-subarray-product-less-than-k](https://github.com/mrishika165/Project_DSA/tree/master/0713-subarray-product-less-than-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -124,6 +125,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0713-subarray-product-less-than-k](https://github.com/mrishika165/Project_DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mrishika165/Project_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/mrishika165/Project_DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+## Binary Search
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/mrishika165/Project_DSA/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/mrishika165/Project_DSA/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
