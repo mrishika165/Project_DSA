@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/mrishika165/Project_DSA/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mrishika165/Project_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/mrishika165/Project_DSA/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/mrishika165/Project_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/mrishika165/Project_DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mrishika165/Project_DSA/tree/master/0022-generate-parentheses) |
+| [0242-valid-anagram](https://github.com/mrishika165/Project_DSA/tree/master/0242-valid-anagram) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mrishika165/Project_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mrishika165/Project_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/mrishika165/Project_DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -144,5 +146,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mrishika165/Project_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/mrishika165/Project_DSA/tree/master/0242-valid-anagram) |
 | [0904-fruit-into-baskets](https://github.com/mrishika165/Project_DSA/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
